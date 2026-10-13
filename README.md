@@ -19,7 +19,7 @@
 ```yaml
 name:       Leo
 role:       Developer & System Administrator
-languages:  [Java, JavaScript, Node.js, Python]
+languages:  [Java, JavaScript, Node.js, go]
 interests:  [Backend Development, DevOps, Minecraft Servers]
 motto:      "Made with ❤️ and 🍺"
 ```
@@ -64,7 +64,7 @@ motto:      "Made with ❤️ and 🍺"
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=TinyBrickBoy&show_icons=true&hide_title=true&hide_border=true&count_private=true&theme=tokyonight)&nbsp;&nbsp;![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TinyBrickBoy&layout=compact&hide_border=true&theme=tokyonight)
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tinybrickboy&theme=github_dark)&nbsp;&nbsp;![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TinyBrickBoy&layout=compact&hide_border=true&theme=tokyonight)
 
 </div>
 
