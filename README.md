@@ -30,12 +30,6 @@ focus:      [Backend Development, DevOps, Minecraft Servers]
 motto:      "Made with ❤️ and 🍺"
 ```
 
-- 🔭 I build backends with **Java** and **Go**, and tooling with **Node.js**
-- 🐧 I run my own infrastructure on **Linux**, **Docker** and **Kubernetes**
-- ⛏️ I host and develop for **Minecraft servers**
-
-> 💡 Click any icon or badge to see my repositories that use it.
-
 ---
 
 ## 🛠️ Tech Stack
