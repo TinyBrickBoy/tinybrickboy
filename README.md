@@ -49,6 +49,7 @@ motto:      "Made with ❤️ and 🍺"
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://github.com/TinyBrickBoy?tab=repositories&language=dockerfile)
 [![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://github.com/TinyBrickBoy?tab=repositories&q=kubernetes)
 [![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://github.com/TinyBrickBoy?tab=repositories&q=linux)
+[![OpenBSD](https://img.shields.io/badge/OpenBSD-F2CA30?style=for-the-badge&logo=openbsd&logoColor=black)](https://github.com/TinyBrickBoy?tab=repositories&q=openbsd)
 [![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://github.com/TinyBrickBoy?tab=repositories)
 [![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/TinyBrickBoy?tab=repositories&q=actions)
 
